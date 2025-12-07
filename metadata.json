@@ -1,0 +1,5 @@
+{
+  "name": "AutoAssist Agent",
+  "description": "An intelligent automotive assistant for service booking, trade-in valuation, and finance triage using Gemini agents.",
+  "requestFramePermissions": []
+}
